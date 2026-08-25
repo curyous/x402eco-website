@@ -1,0 +1,8 @@
+{
+  "name": "Clear Agent Fetch",
+  "description": "Agent skill for POST /v1/fetch: pay $0.005 USDC on Base via x402 to extract public HTML as markdown. Fail is free.",
+  "url": "https://github.com/curyous/clear-agent-fetch",
+  "category": "skills",
+  "logo": "/logos/clear.svg",
+  "install_command": "npx skills add curyous/clear-agent-fetch"
+}

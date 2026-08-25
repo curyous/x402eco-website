@@ -1,0 +1,7 @@
+{
+  "name": "Clear",
+  "description": "Fetch a public URL as markdown. $0.005 USDC on Base via x402 v2 / PayAI. Fail is free.",
+  "url": "https://clear-agent-fetch.fly.dev",
+  "category": "services-endpoints",
+  "logo": "/logos/clear.svg"
+}
